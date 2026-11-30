@@ -12,11 +12,11 @@
 	<key>BuildDetails</key>
 	<dict>
 		<key>DateTime</key>
-		<string>Tue Nov 10 01:51:16 UTC 2026</string>
+		<string>Mon Nov 30 13:08:01 UTC 2026</string>
 		<key>SignalCommit</key>
-		<string>5170fc9f63b6443948ff74c3afa6bb632e8a8f30 up libsignal</string>
+		<string>202b375b31c40264e8351208821fe9a5a627c222 v7.94.2</string>
 		<key>Timestamp</key>
-		<integer>1794275476</integer>
+		<integer>1796044081</integer>
 		<key>XCodeVersion</key>
 		<string>2600.2660</string>
 	</dict>
@@ -39,7 +39,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>7.94.2</string>
+	<string>7.94.3</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleURLTypes</key>
